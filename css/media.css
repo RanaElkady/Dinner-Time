@@ -1,0 +1,40 @@
+/* Responsive styles for card layout */
+@media (max-width: 1000px) {
+  .card-wrapper {
+    flex-direction: column;
+    height: auto;
+    width: 95%;
+  }
+  
+  .carousel{
+    margin-bottom: 80px;
+  }
+  .card-left {
+    width: 100%;
+    border-radius: 25px 25px 0 0;
+  }
+
+  .card-right {
+    width: 100%;
+    border-radius: 0 0 25px 25px;
+  }
+
+  .card-left img {
+    border-radius: 25px 25px 0 0;
+  }
+
+  .meal-info {
+    margin-block:30px;
+    left: 20px;
+    bottom: 30px;
+  }
+
+  .rate-wrapper {
+    top: 10px;
+    left: 10px;
+  }
+
+  #randomRecipeBtn {
+    margin-top: 1rem;
+  }
+}

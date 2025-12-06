@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What's For Dinner</title>
+    <link rel="icon" href="images/recipe-book.png">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/media.css">
+</head>
+
+<body data-bs-spy="scroll">
+    <!-- starting nav -->
+    <nav class="navbar navbar-expand-lg py-1 border-bottom">
+        <div class="container">
+            <div class="navbar-brand d-flex flex-row justify-content-center align-items-center">
+                <div class="me-3 rounded-circle bg-main px-2 py-1 h-25 ">
+                    <i class="fa-solid fa-utensils text-white"></i>
+                </div>
+                <div>
+                    <p class="fw-bolder fs-4 mb-0">What's For Dinner</p>
+                    <span class="f-14 d-block m-0 p-0 p-clr">Your daily meal inspiration</span>
+                </div>
+            </div>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <div class="icons d-flex align-items-center ms-auto">
+                    <i class="fa-solid fa-bookmark light-white w-auto me-4 fs-5 p-clr"></i>
+                    <i class="fa-solid fa-clock-rotate-left light-white me-4 fs-5 p-clr"></i>
+                    <i class="fa-solid fa-gear light-white me-4 fs-5 p-clr"></i>
+                    <div class="img-wrapper border-4">
+                        <img src="images/avatar-1.jpg" class="w-100 rounded-circle border img-border border-3" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-- ending nav -->
+
+    <!-- starting card -->
+    <section class="card pb-4">
+        <div class="container">
+            <div class="card-wrapper row mx-3 my-4 d-flex position-relative rounded-5">
+                <div class="card-left col-5 h-100">
+                    <div
+                        class="rate-wrapper rounded-pill position-absolute bg-white d-flex flex-row justify-content-center px-2 pb-0 f-14 pt-1">
+                        <i class="fa-solid fa-star text-warning mb-2 me-2 mt-1 mb-0"></i>
+                        <p class="mb-0 fw-bold me-1">4.6 </p>
+                        <span class="p-clr">(421 reviews)</span>
+                    </div>
+                    <div class="img-wrapper w-100 h-100">
+                        <img src="" class="object-fit-cover w-100 h-100" alt="">
+                    </div>
+                    <div
+                        class="meal-info d-flex justify-content-between flex-row align-items-center text-center bg-white position-absolute rounded-4 ">
+                        <div class="mx-5 px-1">
+                            <i class="fa-solid fa-clock main-clr fs-5"></i>
+                            <p class="p-clr mb-0 f-14">Prep Time</p>
+                            <p class="fw-bold mb-0 prep-time"></p>
+                        </div>
+                        <div class="me-5 px-1">
+                            <i class="fa-solid fa-fire-burner text-danger fs-5"></i>
+                            <p class="p-clr mb-0 f-14">Cook Time</p>
+                            <p class="fw-bold mb-0 cook-time"></p>
+                        </div>
+                        <div class="me-5 px-1">
+                            <i class="fa-solid fa-users text-primary fs-5"></i>
+                            <p class="p-clr  mb-0 f-14">Servings</p>
+                            <p class="fw-bold mb-0 servings"></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-right col-7 bg-white p-4 d-flex flex-column border-bottom-0">
+                    <div class="right-top mb-3">
+                        <div class="mb-2">
+                            <span
+                                class="bg-success-subtle text-success py-1 px-2 rounded-pill f-12 fw-semibold difficulty"></span>
+                            <span
+                                class="bg-primary-subtle text-primary py-1 px-2 rounded-pill f-12 fw-semibold ms-2 cuisine"></span>
+                        </div>
+                        <div class="d-flex flex-row justify-content-between">
+                            <div>
+                                <h2 class="fs-1 fw-bold"></h2>
+                                <p class="p-clr f-18"></p>
+                            </div>
+                            <div class="d-flex flex-row">
+                                <div class="i-wrapper d-flex justify-content-center align-items-center me-2 rounded-3">
+                                    <i class="fa-solid fa-bookmark "></i>
+                                </div>
+                                <div class="i-wrapper d-flex justify-content-center align-items-center rounded-3"><i
+                                        class="fa-solid fa-share-nodes"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div id="extended-prep" class="alert alert-warning d-none rounded-3 p-3 my-3">
+                            <h6 class="fw-bold mb-1">Extended Preparation Time</h6>
+                            <p class="mb-0">This recipe requires more than 45 minutes to prepare. Plan accordingly!</p>
+                        </div>
+
+                    </div>
+                    <div class="right-mid">
+                        <div class="tab-wrapper row border-bottom pb-3 m-0">
+                            <span class="col-3 menu-btn p-clr fw-semibold f-14 text-center px-0 g-1"
+                                data-bs-target="#Carousel" data-bs-slide-to="0">
+                                <i class="fa-solid fa-list-check me-1"></i>
+                                Ingredients</span>
+                            <span class="col-3 menu-btn p-clr fw-semibold f-14 text-center px-0 g-1"
+                                data-bs-target="#Carousel" data-bs-slide-to="1">
+                                <i class="fa-solid fa-book-open me-1"></i>
+                                Instructions</span>
+                            <span class="col-3 menu-btn p-clr fw-semibold f-14 text-center px-0 g-1"
+                                data-bs-target="#Carousel" data-bs-slide-to="2">
+                                <i class="fa-solid fa-chart-pie me-1"></i>
+                                Nutrition</span>
+                            <span class="col-3 menu-btn p-clr fw-semibold f-14 text-center px-0 g-1"
+                                data-bs-target="#Carousel" data-bs-slide-to="3">
+                                <i class="fa-solid fa-lightbulb me-1"></i>
+                                Chef's Tips</span>
+                        </div>
+                        <!-- CAROUSEL -->
+                        <div id="Carousel" class="carousel h-100" data-bs-interval="false">
+                            <div class="carousel-inner mb-4 h-100 ">
+                                <!-- Slide 1: Ingredients -->
+                                <div class="ingredients carousel-item active overflow-y-auto rounded-4 mt-3 p-4">
+                                    <ul class="list-unstyled mb-0">
+                                        <li class="d-flex">
+                                            <div
+                                                class="numberwrapper bg-main text-white d-flex align-items-center justify-content-center rounded-circle f-12 fw-semibold me-2">
+                                                <span>1</span>
+                                            </div>
+                                            <p></p>
+                                        </li>
+                                        <li class="d-flex">
+                                            <div
+                                                class="numberwrapper bg-main text-white d-flex align-items-center justify-content-center rounded-circle f-12 fw-semibold me-2">
+                                                <span>2</span>
+                                            </div>
+                                            <p></p>
+                                        </li>
+                                        <li class="d-flex">
+                                            <div
+                                                class="numberwrapper bg-main text-white d-flex align-items-center justify-content-center rounded-circle f-12 fw-semibold me-2">
+                                                <span>3</span>
+                                            </div>
+                                            <p></p>
+                                        </li>
+                                        <li class="d-flex">
+                                            <div
+                                                class="numberwrapper bg-main text-white d-flex align-items-center justify-content-center rounded-circle f-12 fw-semibold me-2">
+                                                <span>4</span>
+                                            </div>
+                                            <p></p>
+                                        </li>
+                                        <li class="d-flex">
+                                            <div
+                                                class="numberwrapper bg-main text-white d-flex align-items-center justify-content-center rounded-circle f-12 fw-semibold me-2">
+                                                <span>5</span>
+                                            </div>
+                                            <p></p>
+                                        </li>
+                                        <li class="d-flex">
+                                            <div
+                                                class="numberwrapper bg-main text-white d-flex align-items-center justify-content-center rounded-circle f-12 fw-semibold me-2">
+                                                <span>6</span>
+                                            </div>
+                                            <p></p>
+                                        </li>
+                                        <li class="d-flex">
+                                            <div
+                                                class="numberwrapper bg-main text-white d-flex align-items-center justify-content-center rounded-circle f-12 fw-semibold me-2">
+                                                <span>7</span>
+                                            </div>
+                                            <p></p>
+                                        </li>
+                                        <li class="d-flex">
+                                            <div
+                                                class="numberwrapper bg-main text-white d-flex align-items-center justify-content-center rounded-circle f-12 fw-semibold me-2">
+                                                <span>8</span>
+                                            </div>
+                                            <p></p>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <!-- Slide 2: Instructions -->
+                                <div class="instructions carousel-item mt-3 overflow-y-auto">
+                                    <ul class="list-unstyled">
+                                        <li class="d-flex align-items-center">
+                                            <div
+                                                class="numberwrapper2 bg-main text-white d-flex align-items-center justify-content-center rounded-4 fw-bold me-3 mb-2 f-14">
+                                                <span>1</span>
+                                            </div>
+                                            <p></p>
+                                        </li>
+                                        <li class="d-flex align-items-center">
+                                            <div
+                                                class="numberwrapper2 bg-main text-white d-flex align-items-center justify-content-center rounded-4 fw-bold me-3 mb-2 f-14">
+                                                <span>2</span>
+                                            </div>
+                                            <p></p>
+                                        </li>
+                                        <li class="d-flex align-items-center">
+                                            <div
+                                                class="numberwrapper2 bg-main text-white d-flex align-items-center justify-content-center rounded-4 fw-bold me-3 mb-2 f-14">
+                                                <span>3</span>
+                                            </div>
+                                            <p></p>
+                                        </li>
+                                        <li class="d-flex align-items-center">
+                                            <div
+                                                class="numberwrapper2 bg-main text-white d-flex align-items-center justify-content-center rounded-4 fw-bold me-3 mb-2 f-14">
+                                                <span>4</span>
+                                            </div>
+                                            <p></p>
+                                        </li>
+                                        <li class="d-flex align-items-center">
+                                            <div
+                                                class="numberwrapper2 bg-main text-white d-flex align-items-center justify-content-center rounded-4 fw-bold me-3 mb-2 f-14">
+                                                <span>5</span>
+                                            </div>
+                                            <p></p>
+                                        </li>
+                                        <li class="d-flex align-items-center">
+                                            <div
+                                                class="numberwrapper2 bg-main text-white d-flex align-items-center justify-content-center rounded-4 fw-bold me-3 mb-2 f-14">
+                                                <span>6</span>
+                                            </div>
+                                            <p></p>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <!-- Slide 3: Nutrition -->
+                                <div class="nutrition carousel-item mt-3 overflow-y-auto ps-2">
+                                    <div class="row gy-2 gx-2 d-flex flex-wrap gap-2">
+
+                                        <div
+                                            class="col-6 d-flex justify-content-between align-items-center bg-light py-3 px-2 rounded-4">
+                                            <div class="d-flex flex-row justify-content-center align-items-center">
+                                                <div
+                                                    class="nut-i-wrapper me-2 bg-danger-subtle d-flex justify-content-center align-items-center rounded-3">
+                                                    <i class="fa-solid fa-fire main-clr"></i>
+                                                </div>
+                                                <span class="fw-semibold">Calories</span>
+                                            </div>
+                                            <span class="fw-bold fs-5 nut-cal"></span>
+                                        </div>
+
+                                        <div
+                                            class="col-6 d-flex justify-content-between align-items-center bg-light py-3 px-2 rounded-4">
+                                            <div class="d-flex flex-row justify-content-center align-items-center">
+                                                <div
+                                                    class="nut-i-wrapper me-2 bg-warning-subtle d-flex justify-content-center align-items-center rounded-3">
+                                                    <i class="fa-solid fa-wheat-awn text-warning"></i>
+                                                </div>
+                                                <span class="fw-semibold">Carbohydrates</span>
+                                            </div>
+                                            <span class="fw-bold fs-5 nut-carbs"></span>
+                                        </div>
+
+
+                                        <div
+                                            class="col-6 d-flex justify-content-between align-items-center bg-light py-3 px-2 rounded-4">
+                                            <div class="d-flex flex-row justify-content-center align-items-center">
+                                                <div
+                                                    class="nut-i-wrapper me-2 bg-success-subtle d-flex justify-content-center align-items-center rounded-3">
+                                                    <i class="fa-solid fa-seedling text-success"></i>
+                                                </div>
+                                                <span class="fw-semibold">Fiber</span>
+                                            </div>
+                                            <span class="fw-bold fs-5 nut-fiber"></span>
+                                        </div>
+
+                                        <div
+                                            class="col-6 d-flex justify-content-between align-items-center bg-light py-3 px-2 rounded-4">
+                                            <div class="d-flex flex-row justify-content-center align-items-center">
+                                                <div
+                                                    class="nut-i-wrapper me-2 bg-danger-subtle d-flex justify-content-center align-items-center rounded-3">
+                                                    <i class="fa-solid fa-cube text-danger-emphasis"></i>
+                                                </div>
+                                                <span class="fw-semibold">Sodium</span>
+                                            </div>
+                                            <span class="fw-bold fs-5 nut-sodium"></span>
+                                        </div>
+                                        <div
+                                            class="col-6 d-flex justify-content-between align-items-center bg-light py-3 px-2 rounded-4">
+                                            <div class="d-flex flex-row justify-content-center align-items-center">
+                                                <div
+                                                    class="nut-i-wrapper me-2 bg-danger-subtle d-flex justify-content-center align-items-center rounded-3">
+                                                    <i class="fa-solid fa-droplet text-danger"></i>
+                                                </div>
+                                                <span class="fw-semibold">Fat</span>
+                                            </div>
+                                            <span class="fw-bold fs-5 nut-fat"></span>
+                                        </div>
+                                        <div
+                                            class="col-6 d-flex justify-content-between align-items-center bg-light py-3 px-2 rounded-4">
+                                            <div class="d-flex flex-row justify-content-center align-items-center">
+                                                <div
+                                                    class="nut-i-wrapper me-2 bg-primary-subtle d-flex justify-content-center align-items-center rounded-3">
+                                                    <i class="fa-solid fa-dumbbell text-primary"></i>
+                                                </div>
+                                                <span class="fw-semibold">Protein</span>
+                                            </div>
+                                            <span class="fw-bold fs-5 nut-protein"></span>
+                                        </div>
+
+
+
+
+                                    </div>
+                                </div>
+
+                                <!-- Slide 4: Chef's Tips -->
+                                <div class="tips carousel-item mt-3 overflow-y-auto">
+                                    <div class="tips-container px-3">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <button id="randomRecipeBtn" class="border-0 mt-4 rounded-3 px-4 py-2 text-white bg-main">
+                        <i class="fa-solid fa-rotate me-1"></i> Try Another Recipe
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ending card -->
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/recipes.js"></script>
+    <script src="./js/index.js"></script>
+</body>
+
+</html>
